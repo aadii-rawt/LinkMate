@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "LinkMate - Accept/Delete Requests",
+  "version": "1.2",
+  "description": "Accept or delete LinkedIn connection requests.",
+  "permissions": ["scripting", "activeTab", "storage"],
+  "host_permissions": ["https://www.linkedin.com/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "LinkMate",
+    "default_icon": {
+      "16": "logo.png",
+      "48": "logo.png"
+    }
+  },
+  "icons": {
+    "16": "logo.png",
+    "48": "logo.png",
+    "128": "logo.png"
+  }
+}
